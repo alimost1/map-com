@@ -1,0 +1,19 @@
+{
+  "app_name": "map-com",
+  "version": "1.0.0",
+  "scraper": {
+    "delay_min": 2,
+    "delay_max": 5,
+    "timeout": 30,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+  },
+  "campaign": {
+    "delay_min": 1000,
+    "delay_max": 4000,
+    "batch_size": 50,
+    "retry_attempts": 2
+  },
+  "database": {
+    "path": "data/map_com.db"
+  }
+}

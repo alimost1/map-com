@@ -1,0 +1,6 @@
+{
+  "evolution_api_url": "https://evolution.executioneveryday.com",
+  "api_key": "E21F1E96C693-4144-95FB-C83A66A548C7",
+  "instance_name": "promo",
+  "webhook_url": "https://whatsapp.executioneveryday.com/api/v2/webhooks/evolution"
+}

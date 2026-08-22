@@ -1,0 +1,32 @@
+{
+  "name": "map-com",
+  "version": "1.0.0",
+  "description": "Map-com: Scrape phones and send WhatsApp campaigns via Evolution API",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test src/**/*.test.js",
+    "db:init": "node -e \"import('./src/utils/database.js').then(m => m.initDatabase()).then(() => console.log('DB initialized'))\"",
+    "campaign:create": "node src/index.js campaign:create",
+    "campaign:send": "node src/index.js campaign:send",
+    "campaign:list": "node src/index.js campaign:list",
+    "contacts:import": "node src/index.js contacts:import",
+    "contacts:list": "node src/index.js contacts:list",
+    "scrape": "node src/index.js scrape",
+    "test:whatsapp": "node src/index.js test:whatsapp",
+    "webhook:setup": "node src/index.js webhook:setup"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0",
+    "commander": "^12.0.0",
+    "puppeteer": "^25.5.0",
+    "sqlite": "^5.1.0",
+    "sqlite3": "^5.1.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

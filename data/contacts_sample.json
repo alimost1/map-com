@@ -1,0 +1,7 @@
+[
+  {"phone": "212612345678", "name": "Ahmed Benali", "source": "map", "tags": "villa,buyer", "latitude": 31.6295, "longitude": -7.9811, "address": "Gueliz, Marrakech"},
+  {"phone": "212623456789", "name": "Fatima Zahra", "source": "map", "tags": "apartment,rent", "latitude": 31.6346, "longitude": -7.9997, "address": "Hivernage, Marrakech"},
+  {"phone": "212634567890", "name": "Youssef Alami", "source": "map", "tags": "riad,buyer", "latitude": 31.6225, "longitude": -7.9898, "address": "Medina, Marrakech"},
+  {"phone": "212645678901", "name": "Aicha Bennani", "source": "map", "tags": "terrain,buyer", "latitude": 31.5987, "longitude": -8.0123, "address": "Palmeraie, Marrakech"},
+  {"phone": "212656789012", "name": "Mohamed Tazi", "source": "map", "tags": "villa,rent", "latitude": 31.6456, "longitude": -8.0089, "address": "Agdal, Marrakech"}
+]

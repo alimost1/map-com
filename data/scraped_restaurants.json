@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Restaurant Le Grand Bazar Marrakech",
+    "phone": "0682542513",
+    "address": "PROPRIETE ZANKET EL GUASSABINE, Marrakech 40000",
+    "website": "https://legrandbazarmarrakech.com/",
+    "rating": 4,
+    "reviews": null,
+    "category": "",
+    "url": "https://www.google.com/maps/place/Restaurant+Le+Grand+Bazar+Marrakech/data=!4m7!3m6!1s0xdafef692101f20b:0xe8da16e3c9d0237!8m2!3d31.626996!4d-7.986893!16s%2Fg%2F11tsp3lyyt!19sChIJC_IBIWnvrw0RNwKdPG6hjQ4?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T13:59:41.384Z"
+  },
+  {
+    "name": "Fluffy",
+    "phone": "0660232405",
+    "address": "Au 1er étage du médina mall, 91 hommane fetouaki, Marrakech 40000",
+    "website": "https://web.openflow.pro/65f978f0da540146afaddc6a",
+    "rating": 4,
+    "reviews": 4,
+    "category": "",
+    "url": "https://www.google.com/maps/place/Fluffy/data=!4m7!3m6!1s0xdafef3df52c9663:0xc145b83a9a62e7f2!8m2!3d31.6204156!4d-7.9864452!16s%2Fg%2F11t2d0654v!19sChIJY5Ys9T3vrw0R8udimjq4RcE?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T13:59:50.503Z"
+  },
+  {
+    "name": "COCO ROOFTOP RESTAURANT",
+    "phone": "0688463591",
+    "address": "Rte Dar Daou, Marrakech 40000",
+    "website": "http://www.coco-marrakech.com/",
+    "rating": 4,
+    "reviews": 4,
+    "category": "",
+    "url": "https://www.google.com/maps/place/COCO+ROOFTOP+RESTAURANT/data=!4m7!3m6!1s0xdafef840a475829:0x15d16c6e67ecc9c7!8m2!3d31.6189196!4d-7.9890178!16s%2Fg%2F11ybxdx03z!19sChIJKVhHCoTvrw0Rx8nsZ25s0RU?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T13:59:58.024Z"
+  },
+  {
+    "name": "Comptoir Darna",
+    "phone": "0524437702",
+    "address": "Av. Echouhada, Marrakech 40000",
+    "website": "http://www.comptoirmarrakech.com/",
+    "rating": 4,
+    "reviews": null,
+    "category": "",
+    "url": "https://www.google.com/maps/place/Comptoir+Darna/data=!4m7!3m6!1s0xdafeef58bf0cbfd:0x866d6609ee013e4a!8m2!3d31.6238786!4d-8.0031521!16s%2Fg%2F1vntl7bs!19sChIJ_cvwi_Xurw0RSj4B7glmbYY?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T14:00:04.592Z"
+  },
+  {
+    "name": "Dar Cherifa",
+    "phone": "0524426550",
+    "address": "8 Derb Chorfa Lakbir, Marrakesh 40000",
+    "website": "https://marrakech-riads.com/restaurant-dar-cherifa/",
+    "rating": 4,
+    "reviews": null,
+    "category": "",
+    "url": "https://www.google.com/maps/place/Dar+Cherifa/data=!4m7!3m6!1s0xdafee6826449547:0x9c4511245e527d07!8m2!3d31.6292171!4d-7.9900536!16s%2Fg%2F1q5grpv6n!19sChIJR5VEJmjurw0RB31SXiQRRZw?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T14:00:10.053Z"
+  }
+]

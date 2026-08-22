@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Les Tailleurs de l'Immobilier",
+    "phone": "0614576631",
+    "address": "60 Rue Sourya, Marrakech 40000",
+    "website": "https://lestailleursdelimmobilier.com/",
+    "rating": 4,
+    "reviews": 4,
+    "category": "",
+    "url": "https://www.google.com/maps/place/Les+Tailleurs+de+l%27Immobilier/data=!4m7!3m6!1s0x8312e130a333b9d9:0xb6d083b3c7b90bf2!8m2!3d31.6356087!4d-8.0081163!16s%2Fg%2F11v6cnnj35!19sChIJ2bkzozDhEoMR8gu5x7OD0LY?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T13:58:12.145Z"
+  },
+  {
+    "name": "Agence Immobilière Marrakech | FJ MOROCCO AGENCY",
+    "phone": "0666623918",
+    "address": "4e étage, Centre d'affaires AL MAJID, N°24 Av. Mohammed V, Marrakesh 40000",
+    "website": "https://www.fjmoroccoagency.com/fr/",
+    "rating": 4,
+    "reviews": 4,
+    "category": "",
+    "url": "https://www.google.com/maps/place/Agence+Immobili%C3%A8re+Marrakech+%7C+FJ+MOROCCO+AGENCY/data=!4m7!3m6!1s0xdafef03e080c78f:0xcfaaf35e5ac47973!8m2!3d31.6305202!4d-8.0049253!16s%2Fg%2F11yrv5rxd9!19sChIJj8eA4APvrw0Rc3nEWl7zqs8?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T13:58:18.844Z"
+  },
+  {
+    "name": "Vaneau Maroc",
+    "phone": "0664905373",
+    "address": "Angle rue Loubnane et, Rue Hassania, Marrakech 40000",
+    "website": "https://www.vaneau-maroc.com/fr",
+    "rating": 5,
+    "reviews": 5,
+    "category": "",
+    "url": "https://www.google.com/maps/place/Vaneau+Maroc/data=!4m7!3m6!1s0xdafef5fbd0959c3:0xe914cc9ae41c57a3!8m2!3d31.6344229!4d-8.009546!16s%2Fg%2F11k4_g1220!19sChIJw1kJvV_vrw0Ro1cc5JrMFOk?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T13:58:24.890Z"
+  },
+  {
+    "name": "Luxurious Properties - Agence Immobilière Marrakech",
+    "phone": "0652383800",
+    "address": "ET FERKLA, N 2, RUE ANGLE Rue du Sergent Levet, Marrakech 40000",
+    "website": "https://www.luxuriouspropertiesmarrakech.com/",
+    "rating": 4,
+    "reviews": 4,
+    "category": "",
+    "url": "https://www.google.com/maps/place/Luxurious+Properties+-+Agence+Immobili%C3%A8re+Marrakech/data=!4m7!3m6!1s0x26412e186d162643:0xdacc9ed4fa8abd08!8m2!3d31.6387559!4d-8.0208572!16s%2Fg%2F11v0r084hb!19sChIJQyYWbRguQSYRCL2K-tSezNo?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T13:58:33.435Z"
+  },
+  {
+    "name": "Agence immobilière Marrakech : LA Maroc Agency",
+    "phone": "0662634726",
+    "address": "Centre d’affaires Ibn Nafisa, Rue Ibn Aïcha, Marrakech 40000",
+    "website": "https://www.la-marocagency.com/",
+    "rating": 5,
+    "reviews": 5,
+    "category": "",
+    "url": "https://www.google.com/maps/place/Agence+immobili%C3%A8re+Marrakech+:+LA+Maroc+Agency/data=!4m7!3m6!1s0xdafefdb446b5bdf:0x53e96c34f826d1c6!8m2!3d31.6380726!4d-8.0142763!16s%2Fg%2F11ln1vwm_0!19sChIJ31trRNvvrw0RxtEm-DRs6VM?authuser=0&hl=fr&rclk=1",
+    "source": "google_maps",
+    "scraped_at": "2026-08-10T13:58:42.009Z"
+  }
+]
